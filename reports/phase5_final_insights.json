@@ -1,0 +1,472 @@
+{
+  "campaign_summary": [
+    {
+      "campaign_id": "CAMP_001",
+      "spend_usd": 1613.32,
+      "conversions": 54680,
+      "revenue_usd": 7145.37,
+      "CAC": 0.02950475493782004,
+      "ROAS": 4.428984950288846
+    },
+    {
+      "campaign_id": "CAMP_002",
+      "spend_usd": 559.41,
+      "conversions": 43458,
+      "revenue_usd": 1814.35,
+      "CAC": 0.012872428551705093,
+      "ROAS": 3.2433277917806262
+    },
+    {
+      "campaign_id": "CAMP_003",
+      "spend_usd": 1125.62,
+      "conversions": 179443,
+      "revenue_usd": 1761.08,
+      "CAC": 0.0062728554471336295,
+      "ROAS": 1.564542207849896
+    },
+    {
+      "campaign_id": "CAMP_004",
+      "spend_usd": 1266.35,
+      "conversions": 41949,
+      "revenue_usd": 9710.6,
+      "CAC": 0.030187847147727,
+      "ROAS": 7.668180202945474
+    },
+    {
+      "campaign_id": "CAMP_005",
+      "spend_usd": 283.61,
+      "conversions": 95562,
+      "revenue_usd": 7288.65,
+      "CAC": 0.0029678114731797158,
+      "ROAS": 25.69955220196749
+    },
+    {
+      "campaign_id": "CAMP_006",
+      "spend_usd": 1293.58,
+      "conversions": 85706,
+      "revenue_usd": 890.14,
+      "CAC": 0.015093225678482253,
+      "ROAS": 0.6881213376830192
+    },
+    {
+      "campaign_id": "CAMP_007",
+      "spend_usd": 506.94,
+      "conversions": 19363,
+      "revenue_usd": 4288.8,
+      "CAC": 0.026180860403863037,
+      "ROAS": 8.460172801514972
+    },
+    {
+      "campaign_id": "CAMP_008",
+      "spend_usd": 317.09,
+      "conversions": 62407,
+      "revenue_usd": 4618.45,
+      "CAC": 0.005081000528786834,
+      "ROAS": 14.56510769812987
+    },
+    {
+      "campaign_id": "CAMP_009",
+      "spend_usd": 1907.99,
+      "conversions": 164882,
+      "revenue_usd": 7568.41,
+      "CAC": 0.011571851384626582,
+      "ROAS": 3.9666926975508257
+    },
+    {
+      "campaign_id": "CAMP_010",
+      "spend_usd": 1938.14,
+      "conversions": 29630,
+      "revenue_usd": 2883.18,
+      "CAC": 0.06541140735740804,
+      "ROAS": 1.487601514854448
+    },
+    {
+      "campaign_id": "CAMP_011",
+      "spend_usd": 1655.12,
+      "conversions": 103814,
+      "revenue_usd": 2251.17,
+      "CAC": 0.015943129057737877,
+      "ROAS": 1.3601249456232782
+    },
+    {
+      "campaign_id": "CAMP_012",
+      "spend_usd": 748.3,
+      "conversions": 33786,
+      "revenue_usd": 1268.29,
+      "CAC": 0.022148227076303793,
+      "ROAS": 1.6948950955499131
+    },
+    {
+      "campaign_id": "CAMP_013",
+      "spend_usd": 375.81,
+      "conversions": 21046,
+      "revenue_usd": 4568.99,
+      "CAC": 0.017856599828946117,
+      "ROAS": 12.157712673957585
+    },
+    {
+      "campaign_id": "CAMP_014",
+      "spend_usd": 1431.62,
+      "conversions": 28178,
+      "revenue_usd": 7040.75,
+      "CAC": 0.050806302789410174,
+      "ROAS": 4.918029924141882
+    },
+    {
+      "campaign_id": "CAMP_015",
+      "spend_usd": 992.27,
+      "conversions": 65547,
+      "revenue_usd": 1052.84,
+      "CAC": 0.015138297710040124,
+      "ROAS": 1.0610418535277697
+    },
+    {
+      "campaign_id": "CAMP_016",
+      "spend_usd": 419.67,
+      "conversions": 120093,
+      "revenue_usd": 9194.53,
+      "CAC": 0.0034945417301591266,
+      "ROAS": 21.908952272023257
+    },
+    {
+      "campaign_id": "CAMP_017",
+      "spend_usd": 1091.32,
+      "conversions": 58113,
+      "revenue_usd": 4702.35,
+      "CAC": 0.01877927486104658,
+      "ROAS": 4.308864494373786
+    },
+    {
+      "campaign_id": "CAMP_018",
+      "spend_usd": 261.9,
+      "conversions": 65870,
+      "revenue_usd": 2777.98,
+      "CAC": 0.003976013359647791,
+      "ROAS": 10.607025582283315
+    },
+    {
+      "campaign_id": "CAMP_019",
+      "spend_usd": 1836.78,
+      "conversions": 181565,
+      "revenue_usd": 1391.8,
+      "CAC": 0.010116377055049156,
+      "ROAS": 0.7577390868803013
+    },
+    {
+      "campaign_id": "CAMP_020",
+      "spend_usd": 665.8,
+      "conversions": 46459,
+      "revenue_usd": 2237.23,
+      "CAC": 0.01433091543080996,
+      "ROAS": 3.360213277260439
+    },
+    {
+      "campaign_id": "CAMP_021",
+      "spend_usd": 1392.54,
+      "conversions": 180288,
+      "revenue_usd": 9378.83,
+      "CAC": 0.007723974973375932,
+      "ROAS": 6.735052494003763
+    },
+    {
+      "campaign_id": "CAMP_022",
+      "spend_usd": 761.08,
+      "conversions": 9964,
+      "revenue_usd": 6563.57,
+      "CAC": 0.07638297872340426,
+      "ROAS": 8.62402112787092
+    },
+    {
+      "campaign_id": "CAMP_023",
+      "spend_usd": 1136.12,
+      "conversions": 42802,
+      "revenue_usd": 5408.61,
+      "CAC": 0.026543619457034717,
+      "ROAS": 4.760597472098018
+    },
+    {
+      "campaign_id": "CAMP_024",
+      "spend_usd": 1184.08,
+      "conversions": 31621,
+      "revenue_usd": 6742.56,
+      "CAC": 0.03744600107523481,
+      "ROAS": 5.694344976690765
+    },
+    {
+      "campaign_id": "CAMP_025",
+      "spend_usd": 532.74,
+      "conversions": 45048,
+      "revenue_usd": 4638.89,
+      "CAC": 0.01182605221097496,
+      "ROAS": 8.707605961632316
+    },
+    {
+      "campaign_id": "CAMP_026",
+      "spend_usd": 1945.25,
+      "conversions": 48220,
+      "revenue_usd": 7435.37,
+      "CAC": 0.04034114475321443,
+      "ROAS": 3.8223210384269373
+    },
+    {
+      "campaign_id": "CAMP_027",
+      "spend_usd": 1595.24,
+      "conversions": 40613,
+      "revenue_usd": 953.3,
+      "CAC": 0.03927904858050378,
+      "ROAS": 0.5975903312354254
+    },
+    {
+      "campaign_id": "CAMP_028",
+      "spend_usd": 1891.1,
+      "conversions": 68504,
+      "revenue_usd": 5877.35,
+      "CAC": 0.027605687259138152,
+      "ROAS": 3.1079001639257577
+    },
+    {
+      "campaign_id": "CAMP_029",
+      "spend_usd": 1810.69,
+      "conversions": 7965,
+      "revenue_usd": 2007.14,
+      "CAC": 0.2273308223477715,
+      "ROAS": 1.1084945518006948
+    },
+    {
+      "campaign_id": "CAMP_030",
+      "spend_usd": 1276.22,
+      "conversions": 45081,
+      "revenue_usd": 1641.56,
+      "CAC": 0.028309487367183514,
+      "ROAS": 1.2862672579962702
+    },
+    {
+      "campaign_id": "CAMP_031",
+      "spend_usd": 1859.37,
+      "conversions": 58005,
+      "revenue_usd": 3747.86,
+      "CAC": 0.032055340056891646,
+      "ROAS": 2.0156612185847895
+    },
+    {
+      "campaign_id": "CAMP_032",
+      "spend_usd": 359.29,
+      "conversions": 47460,
+      "revenue_usd": 1372.09,
+      "CAC": 0.007570375052675938,
+      "ROAS": 3.8188928163878755
+    },
+    {
+      "campaign_id": "CAMP_033",
+      "spend_usd": 552.77,
+      "conversions": 118168,
+      "revenue_usd": 1394.49,
+      "CAC": 0.004677831561844154,
+      "ROAS": 2.522730973099119
+    },
+    {
+      "campaign_id": "CAMP_034",
+      "spend_usd": 281.41,
+      "conversions": 17812,
+      "revenue_usd": 3458.43,
+      "CAC": 0.0157988996182349,
+      "ROAS": 12.289648555488432
+    },
+    {
+      "campaign_id": "CAMP_035",
+      "spend_usd": 785.59,
+      "conversions": 40728,
+      "revenue_usd": 9805.35,
+      "CAC": 0.019288695737576116,
+      "ROAS": 12.481510711694396
+    },
+    {
+      "campaign_id": "CAMP_036",
+      "spend_usd": 899.62,
+      "conversions": 46577,
+      "revenue_usd": 2165.64,
+      "CAC": 0.019314683212744488,
+      "ROAS": 2.407283075076143
+    },
+    {
+      "campaign_id": "CAMP_037",
+      "spend_usd": 688.43,
+      "conversions": 145548,
+      "revenue_usd": 663.03,
+      "CAC": 0.004729917278148789,
+      "ROAS": 0.963104455064422
+    },
+    {
+      "campaign_id": "CAMP_038",
+      "spend_usd": 1691.73,
+      "conversions": 19563,
+      "revenue_usd": 7751.96,
+      "CAC": 0.08647600061340285,
+      "ROAS": 4.582267855981747
+    },
+    {
+      "campaign_id": "CAMP_039",
+      "spend_usd": 842.16,
+      "conversions": 7346,
+      "revenue_usd": 8165.67,
+      "CAC": 0.1146419820310373,
+      "ROAS": 9.69610287831291
+    },
+    {
+      "campaign_id": "CAMP_040",
+      "spend_usd": 705.68,
+      "conversions": 32615,
+      "revenue_usd": 3789.89,
+      "CAC": 0.021636670243752872,
+      "ROAS": 5.370550391112119
+    },
+    {
+      "campaign_id": "CAMP_041",
+      "spend_usd": 1176.85,
+      "conversions": 100267,
+      "revenue_usd": 4914.4,
+      "CAC": 0.0117371617780526,
+      "ROAS": 4.175893274419
+    },
+    {
+      "campaign_id": "CAMP_042",
+      "spend_usd": 453.66,
+      "conversions": 35346,
+      "revenue_usd": 6672.85,
+      "CAC": 0.01283483279579019,
+      "ROAS": 14.708922981968875
+    },
+    {
+      "campaign_id": "CAMP_043",
+      "spend_usd": 1643.95,
+      "conversions": 102617,
+      "revenue_usd": 956.56,
+      "CAC": 0.0160202500560336,
+      "ROAS": 0.5818668450986951
+    },
+    {
+      "campaign_id": "CAMP_044",
+      "spend_usd": 334.19,
+      "conversions": 126667,
+      "revenue_usd": 9516.88,
+      "CAC": 0.002638335162275889,
+      "ROAS": 28.47745294592896
+    },
+    {
+      "campaign_id": "CAMP_045",
+      "spend_usd": 1976.4,
+      "conversions": 42269,
+      "revenue_usd": 8923.46,
+      "CAC": 0.04675767110648466,
+      "ROAS": 4.515007083586318
+    },
+    {
+      "campaign_id": "CAMP_046",
+      "spend_usd": 1590.04,
+      "conversions": 216179,
+      "revenue_usd": 2978.49,
+      "CAC": 0.00735520101397453,
+      "ROAS": 1.8732170259867675
+    },
+    {
+      "campaign_id": "CAMP_047",
+      "spend_usd": 557.69,
+      "conversions": 141720,
+      "revenue_usd": 645.39,
+      "CAC": 0.003935153824442563,
+      "ROAS": 1.1572558231275438
+    },
+    {
+      "campaign_id": "CAMP_048",
+      "spend_usd": 209.94,
+      "conversions": 60785,
+      "revenue_usd": 9367.64,
+      "CAC": 0.0034538126182446327,
+      "ROAS": 44.62055825473945
+    },
+    {
+      "campaign_id": "CAMP_049",
+      "spend_usd": 1667.83,
+      "conversions": 18079,
+      "revenue_usd": 5259.88,
+      "CAC": 0.09225233696554012,
+      "ROAS": 3.1537266987642627
+    },
+    {
+      "campaign_id": "CAMP_050",
+      "spend_usd": 1472.34,
+      "conversions": 137868,
+      "revenue_usd": 5624.09,
+      "CAC": 0.010679345460875619,
+      "ROAS": 3.8198310172922016
+    }
+  ],
+  "funnel_totals": {
+    "installs": 39343,
+    "signups": 30049,
+    "first_purchase": 19235,
+    "repeat_purchase": 12938
+  },
+  "funnel_rates": {
+    "signup_rate": 0.7637699209516305,
+    "purchase_rate": 0.6401211354787181,
+    "repeat_rate": 0.6726280218351962
+  },
+  "seo_opportunities": [
+    {
+      "seo_category": "Fitness Gear",
+      "monthly_search_volume": 28133.8,
+      "avg_position": 24.380000000000003,
+      "conversion_rate": 2.369,
+      "seo_opportunity": 4731.226027825439
+    },
+    {
+      "seo_category": "Home Decor",
+      "monthly_search_volume": 31495.6,
+      "avg_position": 27.0,
+      "conversion_rate": 2.488,
+      "seo_opportunity": 1938.254198918478
+    },
+    {
+      "seo_category": "Skin Care",
+      "monthly_search_volume": 27059.0,
+      "avg_position": 26.825,
+      "conversion_rate": 3.46125,
+      "seo_opportunity": 1698.43451050085
+    },
+    {
+      "seo_category": "Astrology Services",
+      "monthly_search_volume": 25647.1,
+      "avg_position": 28.97,
+      "conversion_rate": 2.5789999999999997,
+      "seo_opportunity": 1345.3909953209777
+    },
+    {
+      "seo_category": "Supplements",
+      "monthly_search_volume": 24811.416666666668,
+      "avg_position": 27.900000000000002,
+      "conversion_rate": 2.2416666666666667,
+      "seo_opportunity": 1143.0336249198187
+    }
+  ],
+  "creatives": [
+    {
+      "category": "Fitness Gear",
+      "ad_headline": "Boost your Fitness Gear journey today \u2013 Limited Offer!",
+      "seo_meta": "Discover Fitness Gear products that improve your lifestyle. Shop now and enjoy exclusive deals.",
+      "pdp_text": "Our Fitness Gear collection is designed to give you unmatched quality and value. Trusted by thousands of happy customers."
+    },
+    {
+      "category": "Home Decor",
+      "ad_headline": "Boost your Home Decor journey today \u2013 Limited Offer!",
+      "seo_meta": "Discover Home Decor products that improve your lifestyle. Shop now and enjoy exclusive deals.",
+      "pdp_text": "Our Home Decor collection is designed to give you unmatched quality and value. Trusted by thousands of happy customers."
+    },
+    {
+      "category": "Skin Care",
+      "ad_headline": "Boost your Skin Care journey today \u2013 Limited Offer!",
+      "seo_meta": "Discover Skin Care products that improve your lifestyle. Shop now and enjoy exclusive deals.",
+      "pdp_text": "Our Skin Care collection is designed to give you unmatched quality and value. Trusted by thousands of happy customers."
+    }
+  ]
+}
